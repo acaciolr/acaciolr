@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/acaciolr"><img src="https://img.shields.io/badge/LinkedIn-Ac%C3%A1cio%20Lima%20Rocha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://dbabrabo.com.br"><img src="https://img.shields.io/badge/dbabrabo.com.br-FF8A4C?style=for-the-badge&logo=googlechrome&logoColor=0A0A0A"></a>
+  <a href="https://dbabrabo.com.br"><img src="https://img.shields.io/badge/dbabrabo.com.br-2EC4DC?style=for-the-badge&logo=googlechrome&logoColor=07101F"></a>
   <img src="https://img.shields.io/badge/Oracle%20ACE-Associate-B57BF5?style=for-the-badge&logo=oracle&logoColor=white">
   <img src="https://img.shields.io/badge/Certifica%C3%A7%C3%B5es-14-2ED8C3?style=for-the-badge">
 </p>
@@ -15,7 +15,8 @@ I keep databases alive where downtime has a price tag. Oracle, MySQL, SQL Server
 PostgreSQL — high availability, disaster recovery, performance tuning and the kind of
 troubleshooting that happens at 3 a.m. **Oracle ACE Associate**, 14 Oracle credentials,
 and a habit of turning what I learn into open-source tooling. I also co-founded
-[DBA BRABO](https://dbabrabo.com.br), a technical mentorship program for DBAs in Brazil.
+[BRABO IT DATA SOLUTIONS](https://dbabrabo.com.br), a database consulting company in Brazil,
+and its DBA BRABO Academy, a technical mentorship program for DBAs.
 
 ---
 
@@ -127,8 +128,8 @@ Pronto para Git e para replay entre ambientes.
 
 ### Laboratórios Super DBA
 
-Uma plataforma de laboratório por tecnologia, construída para a mentoria
-[DBA BRABO](https://github.com/DBA-BRABO): instala com um comando, sobe os nós e abre um
+Uma plataforma de laboratório por tecnologia, construída para a
+[DBA BRABO Academy](https://github.com/DBA-BRABO) da BRABO IT DATA SOLUTIONS: instala com um comando, sobe os nós e abre um
 menu em que cada opção executa operação real sobre o banco — e termina com `PASS` ou `FAIL`.
 
 | Laboratório | Estado | O que cobre |
@@ -137,9 +138,9 @@ menu em que cada opção executa operação real sobre o banco — e termina com
 | **PostgreSQL Super DBA** | `em homologação` | replicação, HA, backup/PITR, upgrade, pooling, pgvector, chaos — 112 tópicos executáveis |
 | **MySQL Super DBA** | `em homologação` | 19 topologias: InnoDB Cluster, Group Replication, NDB, Percona XtraDB Cluster, caos e recuperação |
 | **MongoDB Super DBA** | `em homologação` | replica set, sharding, backup/restore com PITR pelo oplog, upgrade/FCV, TLS/x.509 e roles, health/monitoring e chaos/recovery |
-| **Oracle Super DBA** | `em desenvolvimento` | VMs Oracle Linux reais: RAC com ASM, Data Guard, Exadata e ZDLRA |
+| **Oracle Super DBA** | `em desenvolvimento` | Oracle Linux em contêineres LXD: RAC com ASM, Data Guard, GoldenGate; Exadata e ZDLRA simulados em Docker; ODA simulado |
 
-Os laboratórios são privados: o acesso é liberado para os mentorados da DBA BRABO.
+Os laboratórios são privados: o acesso é liberado para os mentorados da DBA BRABO Academy.
 
 ---
 
@@ -161,9 +162,12 @@ Os laboratórios são privados: o acesso é liberado para os mentorados da DBA B
 
 ---
 
-## DBA BRABO
+## BRABO IT DATA SOLUTIONS
 
-Mentoria técnica para DBAs que fundei com Luis Macedo e Weverton Amorim. Não é curso gravado: é acompanhamento em
+Consultoria de bancos de dados que fundei com Luis Macedo e Weverton Amorim: assessment, health check,
+performance, alta disponibilidade, DR, migração e sustentação.
+
+A **DBA BRABO Academy** é a mentoria técnica para DBAs da BRABO IT. Não é curso gravado: é acompanhamento em
 cima de ambiente real, com trilha por tecnologia — Oracle, MySQL, SQL Server, PostgreSQL,
 MongoDB, GoldenGate, Exadata, ODA, ZDLRA e as três nuvens.
 
